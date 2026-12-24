@@ -1,6 +1,6 @@
 # Hi, I'm Chinyere Unamba 👋
 
-I'm a Frontend Developer and 4th-year Medical Student at Rivers State University, Nigeria.
+I'm a Frontend Developer and Medical Student at Rivers State University, Nigeria.
 
 I enjoy building web applications, exploring new technologies, and turning ideas into functional digital products. I'm particularly interested in frontend development, product development, and creating intuitive user experiences.
 
